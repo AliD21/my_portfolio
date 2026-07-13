@@ -1,0 +1,54 @@
+/* ===== RESPONSIVE ===== */
+@media (max-width: 991px) {
+    .hero {
+        padding: 100px 0 60px;
+        text-align: center;
+    }
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .hero .btn-group-custom {
+        justify-content: center;
+    }
+    .hero-social {
+        justify-content: center;
+    }
+    .hero-image-wrapper {
+        margin-top: 40px;
+    }
+    .hero-image {
+        width: 240px;
+        height: 240px;
+    }
+    .timeline-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    .timeline-item .tl-icon {
+        margin-bottom: 4px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .hero .typing-wrap {
+        font-size: 0.95rem;
+        min-height: 2.2rem;
+    }
+    .hero-image {
+        width: 180px;
+        height: 180px;
+    }
+    .stat-card .number {
+        font-size: 2rem;
+    }
+    .contact-form-wrap {
+        padding: 24px;
+    }
+    .section-title {
+        font-size: 1.6rem;
+    }
+}

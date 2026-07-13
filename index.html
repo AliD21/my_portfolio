@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ali AlKarrar Darwish | MIS Student</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+    <!-- Bootstrap 5 + Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+
+    <!-- Local styles -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+    <!-- ===== LOADER ===== -->
+    <div id="loader">
+        <div class="loader-ring"></div>
+        <div class="loader-text">Loading&hellip;</div>
+    </div>
+
+    <!-- ===== SCROLL PROGRESS ===== -->
+    <div id="scrollProgress"></div>
+
+    <!-- ===== PARTICLES ===== -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- ===== FLOATING SHAPES (global) ===== -->
+    <div class="floating-shapes" style="position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;">
+        <span></span><span></span><span></span>
+    </div>
+
+    <!-- ===== NAV ===== -->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#hero">
+                <i class="bi bi-code-square"></i> Ali.dev
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <i class="bi bi-list"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+                    <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <div class="container hero-content">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7" data-aos="fade-right" data-aos-duration="800">
+                    <div class="hero-badge"><i class="bi bi-mortarboard-fill me-1"></i> MIS Student &bull; 2027</div>
+                    <h1>
+                        Hi, I'm <br />
+                        <span class="highlight">Ali AlKarrar</span>
+                    </h1>
+                    <div class="typing-wrap">
+                        <span id="typed-text"></span>
+                    </div>
+                    <p>
+                        Motivated Management Information Systems student at Al Maaref University
+                        with strong knowledge in information systems, databases, and business processes.
+                        Passionate about building technology-driven solutions.
+                    </p>
+                    <div class="btn-group-custom">
+                        <a href="#contact" class="btn-primary-custom">
+                            <i class="bi bi-envelope-paper"></i> Contact Me
+                        </a>
+                        <a href="assets/cv.pdf" download class="btn-outline-custom" id="downloadCV">
+                            <i class="bi bi-download"></i> Download CV
+                        </a>
+                    </div>
+                    <div class="hero-social">
+                        <a href="https://linkedin.com/in/ali-darwish-bb553324a" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="https://github.com/alidarwish" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="mailto:alid210604@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-5 text-center" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-image-ring"></div>
+                        <div class="hero-image-ring"></div>
+                        <img
+                        src="images/profile.jpg"
+                        alt="Ali AlKarrar Darwish"
+                        class="hero-image"
+                        id="profileImage"
+                        />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 mb-2" style="border:1px solid rgba(108,99,255,0.2);">
+                    <i class="bi bi-person-fill me-1"></i> About Me
+                </span>
+                <h2 class="section-title">Know Me <span class="highlight">Better</span></h2>
+                <p class="section-subtitle">A quick look into who I am and what I do</p>
+            </div>
+
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <p class="about-text">
+                        I'm <strong>Ali AlKarrar Darwish</strong>, a Management Information Systems student
+                        at <strong>Al Maaref University</strong> with an expected graduation in 2027.
+                        I have a strong foundation in <strong>information systems</strong>, <strong>database management</strong>,
+                        and <strong>business process analysis</strong>.
+                    </p>
+                    <p class="about-text">
+                        I'm passionate about leveraging technology to solve business problems and
+                        create efficient, user-friendly solutions. I'm currently seeking an
+                        <strong>IT internship</strong>, <strong>IT support</strong>, or
+                        <strong>web developer</strong> role in Lebanon to gain practical experience
+                        and contribute to technology-driven business solutions.
+                    </p>
+                    <p class="about-text mb-0">
+                        <i class="bi bi-geo-alt-fill text-primary me-1"></i> Qaaqaeit El jesr, Lebanon &bull;
+                        <i class="bi bi-telephone-fill text-primary me-1"></i> +961 81 796 125
+                    </p>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left" data-aos-delay="100">
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <div class="stat-card">
+                                <div class="icon"><i class="bi bi-folder-fill"></i></div>
+                                <div class="number" data-count="2">0</div>
+                                <div class="label">Academic Projects</div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="stat-card">
+                                <div class="icon"><i class="bi bi-award-fill"></i></div>
+                                <div class="number" data-count="7">0</div>
+                                <div class="label">Certifications</div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="stat-card">
+                                <div class="icon"><i class="bi bi-code-slash"></i></div>
+                                <div class="number" data-count="12">0</div>
+                                <div class="label">Technical Skills</div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="stat-card">
+                                <div class="icon"><i class="bi bi-calendar-check-fill"></i></div>
+                                <div class="number" data-count="2027">0</div>
+                                <div class="label">Grad Year</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="skills-section" id="skills">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 mb-2" style="border:1px solid rgba(108,99,255,0.2);">
+                    <i class="bi bi-code-square me-1"></i> Skills
+                </span>
+                <h2 class="section-title">My <span class="highlight">Tech Stack</span></h2>
+                <p class="section-subtitle">Technologies and tools I work with</p>
+            </div>
+
+            <div class="row g-3 justify-content-center">
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="50">
+                    <div class="skill-card"><span class="skill-icon">☕</span><div class="skill-name">Java</div><div class="skill-bar"><div class="fill" data-width="75"></div></div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-card"><span class="skill-icon">🐍</span><div class="skill-name">Python</div><div class="skill-bar"><div class="fill" data-width="70"></div></div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="150">
+                    <div class="skill-card"><span class="skill-icon">🐘</span><div class="skill-name">PHP</div><div class="skill-bar"><div class="fill" data-width="65"></div></div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-card"><span class="skill-icon">🟨</span><div class="skill-name">JavaScript</div><div class="skill-bar"><div class="fill" data-width="70"></div></div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="250">
+                    <div class="skill-card"><span class="skill-icon">🖥️</span><div class="skill-name">HTML5</div><div class="skill-bar"><div class="fill" data-width="85"></div></div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-card"><span class="skill-icon">🎨</span><div class="skill-name">CSS3</div><div class="skill-bar"><div class="fill" data-width="80"></div></div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="350">
+                    <div class="skill-card"><span class="skill-icon">🅱️</span><div class="skill-name">Bootstrap</div><div class="skill-bar"><div class="fill" data-width="78"></div></div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="400">
+                    <div class="skill-card"><span class="skill-icon">🗄️</span><div class="skill-name">SQL</div><div class="skill-bar"><div class="fill" data-width="72"></div></div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="450">
+                    <div class="skill-card"><span class="skill-icon">🐬</span><div class="skill-name">MySQL</div><div class="skill-bar"><div class="fill" data-width="70"></div></div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="500">
+                    <div class="skill-card"><span class="skill-icon">🔧</span><div class="skill-name">Git</div><div class="skill-bar"><div class="fill" data-width="75"></div></div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="550">
+                    <div class="skill-card"><span class="skill-icon">🐙</span><div class="skill-name">GitHub</div><div class="skill-bar"><div class="fill" data-width="72"></div></div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="600">
+                    <div class="skill-card"><span class="skill-icon">🐧</span><div class="skill-name">Linux</div><div class="skill-bar"><div class="fill" data-width="65"></div></div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="650">
+                    <div class="skill-card"><span class="skill-icon">🪟</span><div class="skill-name">Windows</div><div class="skill-bar"><div class="fill" data-width="80"></div></div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="700">
+                    <div class="skill-card"><span class="skill-icon">🧩</span><div class="skill-name">VS Code</div><div class="skill-bar"><div class="fill" data-width="85"></div></div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="fade-up" data-aos-delay="750">
+                    <div class="skill-card"><span class="skill-icon">⚡</span><div class="skill-name">XAMPP</div><div class="skill-bar"><div class="fill" data-width="60"></div></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="projects-section" id="projects">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 mb-2" style="border:1px solid rgba(108,99,255,0.2);">
+                    <i class="bi bi-folder-fill me-1"></i> Projects
+                </span>
+                <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+                <p class="section-subtitle">Some of the work I've built</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Project 1 -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+                    <div class="project-card">
+                        <img src="images/project1.png" class="card-img-top" alt="Web-Based Management System">
+                        <div class="card-body">
+                            <h5 class="card-title">Web-Based Management System</h5>
+                            <p class="card-text">Developed using PHP &amp; MySQL for data and business process management. Implements CRUD operations &amp; user authentication.</p>
+                            <div class="tech-tags">
+                                <span>PHP</span><span>MySQL</span><span>Bootstrap</span>
+                            </div>
+                            <div class="btn-group-proj">
+                                <a href="#" class="btn-sm-custom primary"><i class="bi bi-eye"></i> Live</a>
+                                <a href="#" class="btn-sm-custom"><i class="bi bi-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-card">
+                        <img src="images/project2.png" class="card-img-top" alt="Personal Portfolio">
+                        <div class="card-body">
+                            <h5 class="card-title">Personal Portfolio</h5>
+                            <p class="card-text">Built with HTML, CSS, and JavaScript. Showcases MIS-related projects, technical skills, and business applications.</p>
+                            <div class="tech-tags">
+                                <span>HTML5</span><span>CSS3</span><span>JS</span><span>Bootstrap</span>
+                            </div>
+                            <div class="btn-group-proj">
+                                <a href="#" class="btn-sm-custom primary"><i class="bi bi-eye"></i> Live</a>
+                                <a href="#" class="btn-sm-custom"><i class="bi bi-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
+                    <div class="project-card">
+                        <img src="images/project3.png" class="card-img-top" alt="Weather App">
+                        <div class="card-body">
+                            <h5 class="card-title">Weather App</h5>
+                            <p class="card-text">Real-time weather application using a public API. Displays current conditions, forecasts, and interactive maps.</p>
+                            <div class="tech-tags">
+                                <span>JavaScript</span><span>API</span><span>CSS3</span>
+                            </div>
+                            <div class="btn-group-proj">
+                                <a href="#" class="btn-sm-custom primary"><i class="bi bi-eye"></i> Live</a>
+                                <a href="#" class="btn-sm-custom"><i class="bi bi-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-card">
+                        <img src="https://placehold.co/600x400/11142b/6c63ff?text=Student+Management" class="card-img-top" alt="Student Management System">
+                        <div class="card-body">
+                            <h5 class="card-title">Student Management System</h5>
+                            <p class="card-text">A comprehensive system for managing student records, grades, and attendance with role-based access.</p>
+                            <div class="tech-tags">
+                                <span>Java</span><span>SQLite</span><span>JavaFX</span>
+                            </div>
+                            <div class="btn-group-proj">
+                                <a href="#" class="btn-sm-custom primary"><i class="bi bi-eye"></i> Live</a>
+                                <a href="#" class="btn-sm-custom"><i class="bi bi-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="250">
+                    <div class="project-card">
+                        <img src="https://placehold.co/600x400/11142b/6c63ff?text=Inventory+System" class="card-img-top" alt="Inventory System">
+                        <div class="card-body">
+                            <h5 class="card-title">Inventory System</h5>
+                            <p class="card-text">Inventory management solution with stock tracking, order management, and reporting dashboards.</p>
+                            <div class="tech-tags">
+                                <span>PHP</span><span>MySQL</span><span>Bootstrap</span><span>Chart.js</span>
+                            </div>
+                            <div class="btn-group-proj">
+                                <a href="#" class="btn-sm-custom primary"><i class="bi bi-eye"></i> Live</a>
+                                <a href="#" class="btn-sm-custom"><i class="bi bi-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section class="education-section" id="education">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 mb-2" style="border:1px solid rgba(108,99,255,0.2);">
+                    <i class="bi bi-mortarboard-fill me-1"></i> Education
+                </span>
+                <h2 class="section-title">My <span class="highlight">Journey</span></h2>
+                <p class="section-subtitle">Academic background and learning path</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8" data-aos="fade-up">
+                    <div class="timeline-item">
+                        <div class="tl-icon"><i class="bi bi-mortarboard-fill"></i></div>
+                        <div class="tl-content">
+                            <h4>Bachelor of Management Information Technology</h4>
+                            <div class="tl-meta">Al Maaref University &bull; 2023 &ndash; Present</div>
+                            <div class="tl-desc">
+                                Expected Graduation: 2027<br />
+                                Relevant Coursework: Information Systems Management, Database Management,
+                                Business Process Analysis, Web Development, Computer Networks, Operating Systems.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section class="certs-section" id="certifications">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 mb-2" style="border:1px solid rgba(108,99,255,0.2);">
+                    <i class="bi bi-award-fill me-1"></i> Certifications
+                </span>
+                <h2 class="section-title">My <span class="highlight">Credentials</span></h2>
+                <p class="section-subtitle">Professional certifications and courses</p>
+            </div>
+
+            <div class="row g-3 justify-content-center">
+                <div class="col-6 col-sm-4 col-md-3" data-aos="fade-up" data-aos-delay="50">
+                    <div class="cert-card"><div class="cert-icon"><i class="bi bi-shield-check"></i></div><div class="cert-name">IT Essentials</div><div class="cert-org">CISCO &bull; 2025</div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="cert-card"><div class="cert-icon"><i class="bi bi-wifi"></i></div><div class="cert-name">CCNA – Intro</div><div class="cert-org">CISCO &bull; 2023</div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3" data-aos="fade-up" data-aos-delay="150">
+                    <div class="cert-card"><div class="cert-icon"><i class="bi bi-lock-fill"></i></div><div class="cert-name">Cybersecurity</div><div class="cert-org">CISCO &bull; 2023</div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="cert-card"><div class="cert-icon"><i class="bi bi-file-code"></i></div><div class="cert-name">Java</div><div class="cert-org">Udemy &bull; 2024</div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3" data-aos="fade-up" data-aos-delay="250">
+                    <div class="cert-card"><div class="cert-icon"><i class="bi bi-file-code"></i></div><div class="cert-name">Python</div><div class="cert-org">Udemy &bull; 2024</div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="cert-card"><div class="cert-icon"><i class="bi bi-robot"></i></div><div class="cert-name">Robotics</div><div class="cert-org">Ramak &bull; 2023</div></div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3" data-aos="fade-up" data-aos-delay="350">
+                    <div class="cert-card"><div class="cert-icon"><i class="bi bi-phone"></i></div><div class="cert-name">App Inventor</div><div class="cert-org">Ramak &bull; 2022</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="experience-section" id="experience">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 mb-2" style="border:1px solid rgba(108,99,255,0.2);">
+                    <i class="bi bi-briefcase-fill me-1"></i> Experience
+                </span>
+                <h2 class="section-title">Work <span class="highlight">Experience</span></h2>
+                <p class="section-subtitle">Professional journey and roles</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8" data-aos="fade-up">
+                    <div class="timeline-item">
+                        <div class="tl-icon"><i class="bi bi-briefcase-fill"></i></div>
+                        <div class="tl-content">
+                            <h4>IT Intern (Open to Opportunities)</h4>
+                            <div class="tl-meta">Seeking Internship &bull; 2026</div>
+                            <div class="tl-desc">
+                                Actively seeking an IT internship, IT support, or web developer role in Lebanon
+                                to gain practical experience and contribute to technology-driven business solutions.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Add more timeline items as needed -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 mb-2" style="border:1px solid rgba(108,99,255,0.2);">
+                    <i class="bi bi-envelope-paper-fill me-1"></i> Contact
+                </span>
+                <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+                <p class="section-subtitle">Let's connect and build something great</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-5" data-aos="fade-right">
+                    <div class="row g-3">
+                        <div class="col-12">
+                            <div class="contact-card">
+                                <div class="contact-icon"><i class="bi bi-envelope-fill"></i></div>
+                                <h6>Email</h6>
+                                <p><a href="mailto:alid210604@gmail.com">alid210604@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="contact-card">
+                                <div class="contact-icon"><i class="bi bi-telephone-fill"></i></div>
+                                <h6>Phone</h6>
+                                <p><a href="tel:+96181796125">+961 81 796 125</a></p>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="contact-card">
+                                <div class="contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                                <h6>Location</h6>
+                                <p>Qaaqaeit El jesr, Lebanon</p>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="contact-card">
+                                <div class="contact-icon"><i class="bi bi-linkedin"></i></div>
+                                <h6>LinkedIn</h6>
+                                <p><a href="https://linkedin.com/in/ali-darwish-bb553324a" target="_blank">ali-darwish-bb553324a</a></p>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="contact-card">
+                                <div class="contact-icon"><i class="bi bi-github"></i></div>
+                                <h6>GitHub</h6>
+                                <p><a href="https://github.com/alidarwish" target="_blank">github.com/alidarwish</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7" data-aos="fade-left" data-aos-delay="100">
+                    <div class="contact-form-wrap">
+                        <form id="contactForm" action="#" method="POST">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Your Name" required />
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control" placeholder="Your Email" required />
+                                </div>
+                                <div class="col-12">
+                                    <input type="text" class="form-control" placeholder="Subject" />
+                                </div>
+                                <div class="col-12">
+                                    <textarea class="form-control" placeholder="Your Message..." required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn-primary-custom w-100 justify-content-center">
+                                        <i class="bi bi-send-fill"></i> Send Message
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row align-items-center g-3">
+                <div class="col-md-4 text-md-start text-center">
+                    <a class="navbar-brand" href="#hero" style="font-size:1.1rem;">
+                        <i class="bi bi-code-square"></i> Ali.dev
+                    </a>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/ali-darwish-bb553324a" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="https://github.com/alidarwish" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="mailto:alid210604@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 text-md-end text-center">
+                    <p>&copy; 2026 Ali AlKarrar. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button id="backToTop" aria-label="Back to top">
+        <i class="bi bi-chevron-up"></i>
+    </button>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+
+    <!-- Local scripts -->
+    <script src="js/typing.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
